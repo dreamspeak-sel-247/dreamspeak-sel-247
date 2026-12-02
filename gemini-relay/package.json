@@ -1,0 +1,13 @@
+{
+  "name": "dreamspeak-gemini-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chuyen tiep Gemini API tu khu vuc Google ho tro cho DREAMSPEAK-SEL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
